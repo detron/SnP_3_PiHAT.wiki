@@ -7,6 +7,16 @@ De volgende keer mogen jullie weer lekker zelf solderen! ;)
 
 Jaap en ik hebben in de voorbereidingen getracht een eenvoudige addon te maken voor de Raspberry PI waar we een aantal zaken mee kunnen doen:
 * Uitlezen van sensoren
+* Aansturen van LEDjes
+* Uitlezen van een eenvoudige schakelaar
+* Aansluiten van zogenaamde "shitty addons" :) (i2c bus in een "standaard" formfactor)
+* Ruimte voor eigen invulling middels een raster van soldeerpads
+
+# Workshop
+19 Maart zal er via Teams een workshop plaatsvinden waarin ik met jullie door de mogelijkheden wil lopen; wat zaken wil toelichten en interactief wat zaken wil bouwen met jullie.
+
+Voor deelname aan de workshop is het handig om de Raspberry PI voor te bereiden met de verschillende tools en configuratie:
+
 
 
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/PCB_v1.0_front.png)
