@@ -12,6 +12,8 @@ Jaap en ik hebben in de voorbereidingen getracht een eenvoudige addon te maken v
 * Aansluiten van zogenaamde "shitty addons" :) (i2c bus in een "standaard" formfactor)
 * Ruimte voor eigen invulling middels een raster van soldeerpads
 
+We hadden eigenlijk ook een OLED display bedacht maar die bleken niet op tijd leverbaar dus deze is helaas komen te vervallen. Mocht je hem alsnog graag toevoegen dan kan je op bijvoorbeeld Aliexpress zoeken naar een SH1106 display op I2C (let op: geen SPI! En de pinout van een SSD1306 lijkt er veel op, maar de plus en min zijn omgedraaid!)
+
 # Workshop
 19 Maart zal er via Teams een workshop plaatsvinden waarin ik met jullie door de mogelijkheden wil lopen; wat zaken wil toelichten en interactief wat zaken wil bouwen met jullie.
 
