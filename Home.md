@@ -18,7 +18,7 @@ We hadden eigenlijk ook een OLED display bedacht maar die bleken niet op tijd le
 19 Maart zal er via Teams een workshop plaatsvinden waarin ik met jullie door de mogelijkheden wil lopen; wat zaken wil toelichten en interactief wat zaken wil bouwen met jullie.
 
 Voor deelname aan de workshop is het handig om de Raspberry PI voor te bereiden met de verschillende tools en configuratie:
-
+* [Configuratie Raspberry PI](Configuratie-Raspberry-PI)
 
 
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/PCB_v1.0_front.png)
