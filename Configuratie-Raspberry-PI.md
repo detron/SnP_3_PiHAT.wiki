@@ -3,10 +3,12 @@ Ik ga er vanuit dat je een recente versie van Raspberry PI OS draait: [hier te v
 
 Mogelijk dat deze instructies ook toepasbaar zijn op een andere, debian gebaseerde, distributie zoals Ubuntu. Dit is echter niet getest.
 
+Heb je al een werkende Raspberry PI met een basis installatie + internet toegang? Lees dan verder bij de volgende paragraaf. Is je Raspberry PI nog "OS-loos" of wil je met een schone image beginnen ga dan eerst naar de:
+* [Basis installatie Raspberry PI](Basis-installatie-Raspberry-PI)
+
 # Prepare.sh
 De voorbereidingen kan je op 2 manieren voor elkaar krijgen; als enkel commando die een script af trapt of als een serie commando's. De one-liner is als volgt:
-`# Ik gok dat de url nog niet klopt :) 
-wget -O - https://github.com/detron/SnP_3_PiHAT/raw/prepare.sh | sudo sh -`
+`wget -O - https://github.com/detron/SnP_3_PiHAT/raw/master/prepare.sh | sudo sh -`
 Wil je weten wat hier uiteindelijk gebeurt en/of voer je de stappen liever handmatig uit lees dan verder :)
 
 # Packages
