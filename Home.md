@@ -8,7 +8,7 @@ De volgende keer mogen jullie weer lekker zelf solderen! ;)
 Jaap en ik hebben in de voorbereidingen getracht een eenvoudige addon te maken voor de Raspberry PI waar we een aantal zaken mee kunnen doen:
 * Uitlezen van sensoren ([bme280](BME280%20Sensor))
 * Aansturen van [LEDjes](GPIO%20Output) via GPIO pinnen
-* Uitlezen van een eenvoudige [schakelaar](GPIO_input) via GPIO pin
+* Uitlezen van een eenvoudige [schakelaar](GPIO%20Input) via GPIO pin
 * Aansluiten van zogenaamde "[shitty addons](shitty_addon)" :) (i2c bus in een "standaard" formfactor)
 * Ruimte voor eigen invulling middels een raster van soldeerpads
 
