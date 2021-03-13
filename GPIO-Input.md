@@ -19,7 +19,7 @@ GPIO.setmode(GPIO.BOARD)
 GPIO.setup(schakelaar, GPIO.IN)
 
 print("Waiting until switch is pressed...")
-while GPIO.input(15) == 0:
+while GPIO.input(schakelaar) == 0:
     time.sleep(0.1)
 
 print("Switch is pressed!")
