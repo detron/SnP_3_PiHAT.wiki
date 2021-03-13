@@ -6,10 +6,10 @@ In een jaar van thuiswerken is het organiseren van een soldeer workshop wellicht
 De volgende keer mogen jullie weer lekker zelf solderen! ;)
 
 Jaap en ik hebben in de voorbereidingen getracht een eenvoudige addon te maken voor de Raspberry PI waar we een aantal zaken mee kunnen doen:
-* Uitlezen van sensoren
-* Aansturen van LEDjes
-* Uitlezen van een eenvoudige schakelaar
-* Aansluiten van zogenaamde "shitty addons" :) (i2c bus in een "standaard" formfactor)
+* Uitlezen van sensoren ([bme280](sensor_bme280))
+* Aansturen van [LEDjes](GPIO_output) via GPIO pinnen
+* Uitlezen van een eenvoudige [schakelaar](GPIO_input) via GPIO pin
+* Aansluiten van zogenaamde "[shitty addons](shitty_addon)" :) (i2c bus in een "standaard" formfactor)
 * Ruimte voor eigen invulling middels een raster van soldeerpads
 
 We hadden eigenlijk ook een OLED display bedacht maar die bleken niet op tijd leverbaar dus deze is helaas komen te vervallen. Mocht je hem alsnog graag toevoegen dan kan je op bijvoorbeeld Aliexpress zoeken naar een SH1106 display op I2C (let op: geen SPI! En de pinout van een SSD1306 lijkt er veel op, maar de plus en min zijn omgedraaid!)
