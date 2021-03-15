@@ -2,6 +2,7 @@ Hier gaan we nog beschrijven wat de opties zijn van de hardware op de HAT
 # LED's
 Er zitten 4 SMD ledjes op het bord, aansturen van deze ledjes kan met de GPIO pinnen 35 t/m 38. Voor meer informatie zie ook [GPIO Output](GPIO%20Output)
 # Schakelaar
+1 schakelaar aanwezig. Bijvoorbeeld in te zetten als 'shutdown' knop?? Zie [GPIO Input](GPIO%20Input)
 
 # BME280 Sensor
 Op een JST kabel zodat je hem zeker niet frituurt: de [BME280](BME280%20Sensor) sensor met luchtvochtigheid, temperatuur en luchtdruk meting!
