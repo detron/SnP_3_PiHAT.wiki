@@ -1,11 +1,13 @@
 Hier gaan we nog beschrijven wat de opties zijn van de hardware op de HAT
 # LED's
-
+Er zitten 4 SMD ledjes op het bord, aansturen van deze ledjes kan met de GPIO pinnen 35 t/m 38. Voor meer informatie zie ook [GPIO Output](GPIO%20Output)
 # Schakelaar
 
 # BME280 Sensor
+Op een JST kabel zodat je hem zeker niet frituurt: de [BME280](BME280%20Sensor) sensor met luchtvochtigheid, temperatuur en luchtdruk meting!
 
 # Shitty Addon
+In de wereld van Hacking events zijn de zogenaamde "event badges" een wereld op zichzelf. Voor ieder zich respecterend event wordt er een badge ontwikkeld. Maar een event badge is geen echte event badge zonder een "shitty addon" header. Daarmee kan je allerlei "randapparatuur" op de badge aansluiten...
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/standard1.png)
 
 # OLED
