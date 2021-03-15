@@ -18,7 +18,7 @@ Om dit voor elkaar te krijgen moet de micro-sd kaart worden aangepast voor je hi
 Om SSH vanaf de 1e boot in te schakelen kan je eenvoudig op de FAT32 partitie van je micro-sd kaart een leeg bestand maken met de naam `ssh`. Dit is voldoende om ervoor te zorgen dat SSH voortaan automatisch start.
 
 ## RJ45 / Ethernet
-Indien je hem bedraad gaat aansluiten kan je hier stoppen en zou je Raspberry PI na opstarten direct bereikbaar moeten zijn via SSH. Echter als je WiFi wil gebruiken lees dan nog even verder.
+Indien je hem bedraad gaat aansluiten kan je de volgende paragraaf skippen en zou je Raspberry PI na opstarten direct bereikbaar moeten zijn via SSH. Echter als je WiFi wil gebruiken lees dan nog even verder.
 
 ## WiFi
 Om vanaf de 1e boot verbinding te kunnen maken met je wireless netwerk thuis zal je de naam en het wachtwoord van je netwerk moeten opslaan op de MicroSD kaart. Hiervoor dien je met bijvoorbeeld notepad++ een tekst bestand aan te maken op de FAT32 partitie van de MicroSD kaart. Ik schrijf bewust notepad++ omdat de regeleindes van dit bestand voorzien moeten zijn van UNIX-style 'newlines' (\n) in plaats van de Windows methode (\r\n)
@@ -37,3 +37,77 @@ network={
 ```
 
 Pas uiteraard de naam en de psk aan
+
+# Connecting...
+Als je bovenstaande hebt doorgewerkt prik je de micro-SD kaart in je Raspberry PI en sluit de voeding aan (plus eventueel rj45 als je niet voor wifi kiest).
+
+Na enkele minuten zou de Raspberry Pi bereikbaar moeten zijn via raspberrypi.local:
+```
+C:\Users\Eric>ping raspberrypi.local
+
+Pinging raspberrypi.local [fe80::6b79:610:1fc2:b0b6%30] with 32 bytes of data:
+Reply from fe80::6b79:610:1fc2:b0b6%30: time=1ms
+Reply from fe80::6b79:610:1fc2:b0b6%30: time=1ms
+Reply from fe80::6b79:610:1fc2:b0b6%30: time=1ms
+Reply from fe80::6b79:610:1fc2:b0b6%30: time=1ms
+
+Ping statistics for fe80::6b79:610:1fc2:b0b6%30:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+```
+
+**LET OP** Helaas is de WiFi adapter van je PI 'by default' niet handig ingesteld. Door power-saving kan het voorkomen dat hij zich niet laat pingen en dus ook niet op mDNS reageert. Als je in je router opzoekt welk IPv4 adres hij heeft gekregen en je blijft dit adres wat langer pingen zal je zien dat hij na een tijdje wel gaat reageren:
+
+```
+C:\Users\Eric>ping 10.4.10.60
+
+Pinging 10.4.10.60 with 32 bytes of data:
+Reply from 10.4.10.55: Destination host unreachable.
+Reply from 10.4.10.55: Destination host unreachable.
+Reply from 10.4.10.55: Destination host unreachable.
+Reply from 10.4.10.60: bytes=32 time=3ms TTL=64
+
+Ping statistics for 10.4.10.60:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 3ms, Maximum = 3ms, Average = 3ms
+```
+
+Daarom is het aan te raden deze power-saving uit te zetten via SSH zodra je kan inloggen. Met bijvoorbeeld Putty log je in op de Raspberry PI en gaat vervolgens het volgende commando uitvoeren: `iw wlan0 set power_save off`
+
+Om deze wijziging permanent te maken na iedere reboot kunnen we het bestand `/etc/rc.local` aanpassen door deze regel op te nemen voor de `exit 0`.
+Open het bestand met een editor: `sudo nano /etc/rc.local` en zorg ervoor dat de inhoud er als volgt uitziet:
+
+```
+#!/bin/sh -e
+#
+# rc.local
+#
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+#
+# In order to enable or disable this script just change the execution
+# bits.
+#
+# By default this script does nothing.
+
+# Print the IP address
+_IP=$(hostname -I) || true
+if [ "$_IP" ]; then
+  printf "My IP address is %s\n" "$_IP"
+fi
+
+iw wlan0 set power_save off
+
+exit 0
+```
+
+Vervolgens sluit je af met CTRL-X en druk je op Y gevolgd door [enter]
+
+Als we de PI nu herstarten en de power_save controleren zullen we zien dat deze uit staat:
+```
+pi@raspberrypi:~ $ sudo iw wlan0 get power_save
+Power save: off
+```
