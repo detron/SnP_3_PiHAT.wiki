@@ -9,7 +9,11 @@ Op een JST kabel zodat je hem zeker niet frituurt: de [BME280](BME280%20Sensor) 
 
 # Shitty Addon
 In de wereld van Hacking events zijn de zogenaamde "event badges" een wereld op zichzelf. Voor ieder zich respecterend event wordt er een badge ontwikkeld. Maar een event badge is geen echte event badge zonder een "shitty addon" header. Daarmee kan je allerlei "randapparatuur" op de badge aansluiten...
+
+Hieronder de originele beschrijving van deze "standaard"!
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/standard1.png)
+
+Voor meer informatie zie ook de beschrijving op Hackaday: https://hackaday.com/2019/03/20/introducing-the-shitty-add-on-v1-69bis-standard/
 
 # OLED
 Helaas is deze optie gesneuveld door slechte leverbaarheid. Op eigen initiatief toevoegen is zeker mogelijk!
