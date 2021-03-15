@@ -28,7 +28,7 @@ update_config=1
 country=NL
 
 network={
-ssid="MijnWifiNetwerk"
+  ssid="MijnWifiNetwerk"
   psk="OhSoSecret"
   key_mgmt=WPA-PSK
 }
