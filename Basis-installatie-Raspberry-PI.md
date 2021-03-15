@@ -5,7 +5,7 @@ Ga allereerst naar https://www.raspberrypi.org/software/ om de imager te downloa
 
 Na het installeren van de basis image zou je deze in je Raspberry PI kunnen steken. Lees echter nog even verder voor alternatieve opties die je op dit moment hebt.
 
-![](https://github.com/detron/SnP_3_PiHAT/raw/master/2021-03-15%2019_28_56-Raspberry%20Pi%20Imager v1.5.png)
+![](https://github.com/detron/SnP_3_PiHAT/raw/master/2021-03-15%2019_28_56-Raspberry%20Pi%20Imager%20v1.5.png)
 
 # Headless via WiFi en SSH
 Indien je een toetsenbord, muis en display over hebt zou je de Raspberry PI prima volledig kunnen aansluiten om deze zo als "desktop" te gebruiken.
