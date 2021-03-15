@@ -21,4 +21,4 @@ Voor deelname aan de workshop is het handig om de Raspberry PI voor te bereiden 
 * [Configuratie Raspberry PI](Configuratie-Raspberry-PI)
 
 
-![](https://github.com/detron/SnP_3_PiHAT/raw/master/PCB_v1.0_front.png)
+![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/PCB_v1.0_front.png)
