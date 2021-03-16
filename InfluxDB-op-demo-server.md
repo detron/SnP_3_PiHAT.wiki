@@ -1,7 +1,7 @@
 # Intro
 Om alle sensoren van alle deelnemers een beetje leuk in beeld te krijgen heb ik een grafana server opgezet met een InfluxDB backend.
 
-https://grafana.cloud.frotmail.nl
+https://grafana.cloud.frotmail.nl (user: guest pass: snp3)
 
 # Installatie
 `sudo apt install influxdb-client python3-influxdb` Is voldoende om de software voor influx op de PI te krijgen. Je installeert zo de client-side package en de python3 module.
