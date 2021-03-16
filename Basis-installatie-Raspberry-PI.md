@@ -17,6 +17,8 @@ Om dit voor elkaar te krijgen moet de micro-sd kaart worden aangepast voor je hi
 ## SSH
 Om SSH vanaf de 1e boot in te schakelen kan je eenvoudig op de FAT32 partitie van je micro-sd kaart een leeg bestand maken met de naam `ssh`. Dit is voldoende om ervoor te zorgen dat SSH voortaan automatisch start.
 
+Het kan zijn dat na het maken van de SD card je hem even opnieuw in je PC moet stoppen; daarna moet de FAT partitie zichtbaar en toegankelijk zijn.
+
 ## RJ45 / Ethernet
 Indien je hem bedraad gaat aansluiten kan je de volgende paragraaf skippen en zou je Raspberry PI na opstarten direct bereikbaar moeten zijn via SSH. Echter als je WiFi wil gebruiken lees dan nog even verder.
 
