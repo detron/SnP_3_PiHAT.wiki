@@ -78,6 +78,11 @@ Approximate round trip times in milli-seconds:
 
 Daarom is het aan te raden deze power-saving uit te zetten via SSH zodra je kan inloggen. Met bijvoorbeeld Putty log je in op de Raspberry PI en gaat vervolgens het volgende commando uitvoeren: `iw wlan0 set power_save off`
 
+De standaard inloggegevens zijn: 
+
+username: pi
+wachtwoord: raspberry
+
 Om deze wijziging permanent te maken na iedere reboot kunnen we het bestand `/etc/rc.local` aanpassen door deze regel op te nemen voor de `exit 0`.
 Open het bestand met een editor: `sudo nano /etc/rc.local` en zorg ervoor dat de inhoud er als volgt uitziet:
 
