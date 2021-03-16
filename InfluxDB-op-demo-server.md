@@ -34,4 +34,30 @@ Je ziet hier dat je met show databases de database van grafana ziet. De snp3 use
 
 # Demo code
 
-`TODO`
+```
+import bme280pi
+from influxdb import InfluxDBClient
+
+locatie = "too_lame_to_change_location"
+naam = "nobody"
+
+try:
+    print("Retrieving sensor data...")
+    sensor = bme280pi.Sensor()
+    sensordata = sensor.get_data()
+    humidity = sensordata['humidity']
+    temperature = sensordata['temperature']
+    pressure = sensordata['pressure']
+except:
+    raise Exception('Error retrieving sensor data')
+
+print("Sensor data retrieved... Writing to db...")
+
+try:
+    db = InfluxDBClient('influx.cloud.frotmail.nl',8086,'snp3','ohsosecret','grafana', ssl=True)
+    jso = [ {"measurement": "environment", "tags":{"locatie": locatie, "naam": naam }, "fields": { "temperature": temperature, "humidity": humidity, "pressure": pressure } }]
+    db.write_points(jso)
+except Exception as e:
+    print("Dit is een foutmelding:",e)
+
+```
