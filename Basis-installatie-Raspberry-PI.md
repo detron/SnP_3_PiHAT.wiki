@@ -38,7 +38,7 @@ network={
 }
 ```
 
-Pas uiteraard de naam en de psk aan
+Pas uiteraard de naam en de psk aan; let op, de naam van je Wifi netwerk is hoofdlettergevoelig!
 
 # Connecting...
 Als je bovenstaande hebt doorgewerkt prik je de micro-SD kaart in je Raspberry PI en sluit de voeding aan (plus eventueel rj45 als je niet voor wifi kiest).
