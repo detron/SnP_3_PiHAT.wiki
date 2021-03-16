@@ -76,7 +76,7 @@ Approximate round trip times in milli-seconds:
     Minimum = 3ms, Maximum = 3ms, Average = 3ms
 ```
 
-Daarom is het aan te raden deze power-saving uit te zetten via SSH zodra je kan inloggen. Met bijvoorbeeld Putty log je in op de Raspberry PI en gaat vervolgens het volgende commando uitvoeren: `iw wlan0 set power_save off`
+Daarom is het aan te raden deze power-saving uit te zetten via SSH zodra je kan inloggen. Met bijvoorbeeld Putty log je in op de Raspberry PI en gaat vervolgens het volgende commando uitvoeren: `sudo iw wlan0 set power_save off`
 
 De standaard inloggegevens zijn: 
 
