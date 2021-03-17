@@ -28,7 +28,7 @@ Mocht je dus de OLED module alsnog willen bestellen let dan op de pinout:
 Er zijn SPI versies van de OLED module; deze hebben meer pinnen en dat gaat dus ook niet zomaar passen :) 
 Je hebt dus de I2C versie nodig!
 
-# MosFET
+# MOSFET
 Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra componenten bijgeleverd. Het is hiermee mogelijk een MOSFET toe te voegen aan het bordje om zo bijvoorbeeld een 5V output te schakelen met meer vermogen.
 
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet_schema.png)
