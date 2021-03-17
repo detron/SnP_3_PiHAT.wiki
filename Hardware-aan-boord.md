@@ -33,12 +33,17 @@ Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra compone
 
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet_schema.png)
 
+De meegeleverde MOSFET is een zogenaamde N-channel MOSFET. Dit betekend dat het te schakelen apparaat permanent aan de +5v hangt maar dat de GND of - wordt geschakeld door de MOSFET.
+
 Allereerst dien je een GPIO pin te kiezen waar je de MOSFET mee gaat schakelen.
 GPIO 0 en 1 zijn 'speciaal' en kan je niet zomaar gebruiken, pak bijvoorbeeld GPIO17 of GPIO18...
 
 Vervolgens kan je in de datasheet van de MOSTFET opzoeken welke pinnen waar voor gebruikt moeten worden: https://datasheetspdf.com/pdf-file/729030/Alpha&OmegaSemiconductors/AOD482/1
 
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet-pins.png)
+* Gate: Pin 1 - Dit is de pin die naar je Raspberry PI GPIO gaat via een weerstand
+* Drain: Pin 2 - Dit is een korte pin; de brede connector aan de bovenzijde is ook de drain. Dit wordt aangesloten op de - van het te schakelen apparaat
+* Source: Pin 3 - Deze gaat naar de GND van je Raspberry PI.
 
 Daarna kan je zelf de soldeerbout ter hand nemen en bakken maar :P
 
