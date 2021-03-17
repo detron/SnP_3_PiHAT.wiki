@@ -29,4 +29,17 @@ Er zijn SPI versies van de OLED module; deze hebben meer pinnen en dat gaat dus 
 Je hebt dus de I2C versie nodig!
 
 # MosFET
-Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra componenten bijgeleverd. Het is hiermee mogelijk een MOSFET toe te voegen aan het bordje om zo bijvoorbeeld een 5V output te schakelen met meer vermogen. To be continued!
+Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra componenten bijgeleverd. Het is hiermee mogelijk een MOSFET toe te voegen aan het bordje om zo bijvoorbeeld een 5V output te schakelen met meer vermogen.
+
+![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet_schema.png)
+
+Allereerst dien je een GPIO pin te kiezen waar je de MOSFET mee gaat schakelen.
+GPIO 0 en 1 zijn 'speciaal' en kan je niet zomaar gebruiken, pak bijvoorbeeld GPIO17 of GPIO18...
+
+Vervolgens kan je in de datasheet van de MOSTFET opzoeken welke pinnen waar voor gebruikt moeten worden: https://datasheetspdf.com/pdf-file/729030/Alpha&OmegaSemiconductors/AOD482/1
+
+![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/mosfet-pins.png)
+
+Daarna kan je zelf de soldeerbout ter hand nemen en bakken maar :P
+
+Het raster van soldeerpads bevat nog 1 eigenschap die je moet weten, de onderste en bovenste rij pads zijn met elkaar verbonden en bieden GND en 5V+ aan. Zie daarvoor ook het opschrift op je PCB
