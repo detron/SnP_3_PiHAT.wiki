@@ -1,6 +1,6 @@
-Hier gaan we nog beschrijven wat de opties zijn van de hardware op de HAT
 # LED's
 Er zitten 4 SMD ledjes op het bord, aansturen van deze ledjes kan met de GPIO pinnen 35 t/m 38. Voor meer informatie zie ook [GPIO Output](GPIO%20Output)
+
 # Schakelaar
 1 schakelaar aanwezig. Bijvoorbeeld in te zetten als 'shutdown' knop?? Zie [GPIO Input](GPIO%20Input)
 
@@ -17,6 +17,16 @@ Voor meer informatie zie ook de beschrijving op Hackaday: https://hackaday.com/2
 
 # OLED
 Helaas is deze optie gesneuveld door slechte leverbaarheid. Op eigen initiatief toevoegen is zeker mogelijk!
+De OLED die ik had besteld was een SH1106 module. Deze lijkt erg veel op de SSD1306 maar let op; de VCC en GND zijn hiervan omgedraait!
+
+Mocht je dus de OLED module alsnog willen bestellen let dan op de pinout:
+* pin 1: GND
+* pin 2: VCC
+* pin 3: SCL
+* pin 4: SDA
+
+Er zijn SPI versies van de OLED module; deze hebben meer pinnen en dat gaat dus ook niet zomaar passen :) 
+Je hebt dus de I2C versie nodig!
 
 # MosFET
 Om zelf solderen toch nog een beetje aan te moedigen hebben we wat extra componenten bijgeleverd. Het is hiermee mogelijk een MOSFET toe te voegen aan het bordje om zo bijvoorbeeld een 5V output te schakelen met meer vermogen. To be continued!
