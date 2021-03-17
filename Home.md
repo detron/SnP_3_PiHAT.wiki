@@ -20,5 +20,8 @@ We hadden eigenlijk ook een OLED display bedacht maar die bleken niet op tijd le
 Voor deelname aan de workshop is het handig om de Raspberry PI voor te bereiden met de verschillende tools en configuratie:
 * [Configuratie Raspberry PI](Configuratie-Raspberry-PI)
 
-
+# Het bordje
+Je HAT komt deze week ongeveer binnen en bevat een printplaatje die er ongeveer als volgt uitziet:
 ![](https://github.com/detron/SnP_3_PiHAT/raw/master/images/PCB_v1.0_front.png)
+
+Voor meer informatie over de mogelijkheden zie ook [deze pagina](Hardware%20aan%20boord)
