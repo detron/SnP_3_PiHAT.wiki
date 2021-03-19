@@ -53,6 +53,10 @@ docker-compose up -d influxdb
 
 Nu zal hij de image binnen trekken en de container aanmaken...
 # Database aanmaken voor Grafana
+Voor we verbinding kunnen maken hebben we de influxDB client nodig:
+```
+sudo apt install influxdb-client
+```
 Om een database te hebben waar we de metrics in weg kunnen schrijven (en Grafana mooie grafiekjes van kunnen laten maken) maken we deze eerst aan:
 ```
 pi@raspberrypi:~ $ influx -host 127.0.0.1
